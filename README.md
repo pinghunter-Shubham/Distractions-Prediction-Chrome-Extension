@@ -73,12 +73,13 @@ npm run build
 
 ## Troubleshooting
 
+
 - If the backend packages are missing, install them with pip as shown above.
 - If `chrome.tabs.query` returns no data during development, load the built extension into Chrome (dev server won't provide the chrome API).
 
 ---
 
-If you want, I can:
-- Add a simple pytest test for the backend `/classify` endpoint.
-- Wire up a small scikit-learn example model (train on synthetic data) and demonstrate saving/loading it.
-- Provide a tiny PowerShell script to automate build + load packaging steps.
+## Future Scope
+
+- Adding the AI enginnering for implelemnting the in vast websites and Automate the predection process
+
